@@ -37,9 +37,9 @@ if __name__ == "__main__":
     resultado = calculadora.realizar_operacion()
     print(f"El resultado de la operación es: {resultado}")
     while True:
-        operacion = input("Ingrese la operación: ")
+        operacion = input("Ingrese la operación: ")  # Pide la nueva operación
         if operacion == "salir":
             break
-        calculadora.pedir_numeros()
+        calculadora.pedir_numeros()  # Pide los números para la nueva operación
         resultado = calculadora.realizar_operacion()
         print(f"El resultado de la operación es: {resultado}")
